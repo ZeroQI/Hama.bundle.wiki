@@ -5,9 +5,11 @@ Already created ones: https://github.com/BigNoid/Aeon-Nox/tree/master/media/flag
 On Plex however, it uses 512x288px .png located in '/volume1/Plex/Library/Application Support/Plex Media Server/Plug-ins/Media-Flags.bundle/Contents/Resources/Studio/'.
 substitutions.xml file in parent folder contain the mappings and needs amending
  
+<PRE><CODE>
 <match name="Animal_Planet" expression="animalplanet" />
 <match name="Animal_Planet" expression="Animal_Planet" />
 <match name="Animal_Planet" expression="animal planet" />
+</CODE></PRE>
  
    . name is the name of the pnd, spaces and hyphens are mostly converted to underscores (remember reading about spaces not being allowed for filename but could spot exceptions in the xml)
    . expression is the name in the databases (since logos are used by plex, so movies and series agents will also use them) [one line per expression, can point to the same name]
