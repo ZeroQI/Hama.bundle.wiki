@@ -23,7 +23,8 @@ sudo chown plex:plex /var/lib/plexmediaserver/Library/Application\ Support/Plex\
 sudo service plexmediaserver restart
 ```
 
-##Updating.
+##Updating (not working properly)
+This isn't working correctly with the file permissions being changed.
 ```bash
 sudo service plexmediaserver stop
 cd /var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Plug-ins/Hama.bundle
