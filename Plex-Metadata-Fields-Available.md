@@ -45,7 +45,6 @@ __X____ | thumbs                 | A container of proxy objects representing the
 Metadata source    | AniDB.net | TheTVDB.com | TheMovieDB.net | OBDbAPI.com  | Plex TVDB Themes  | Scudlee's mapping file
 ------------------ | --------- | ----------- | -------------- | ------------ | ----------------- | ----------------------
 Metadata Hama tags | anidb | tvdb, tvdb2, tvdb3, tvdb4 | tmdb, tsdb | imdb | N/A | N/A 
------------------- | --------- | ----------- | -------------- | ------------ | ----------------- | ----------------------
 TV_Show - Serie   - title                   | Yes                      | Yes                       |                 | | | 
 TV_Show - Serie   - summary                 | Yes                      | Yes                       |                 | | | 
 TV_Show - Serie   - originally_available_at | Yes                      | Yes                       |                 | | | 
