@@ -5,9 +5,9 @@ Already created ones: https://github.com/BigNoid/Aeon-Nox/tree/master/media/flag
 On Plex however, it uses 512x288px *.png located in '/volume1/Plex/Library/Application Support/Plex Media Server/Plug-ins/Media-Flags.bundle/Contents/Resources/Studio/'. 
 
 substitutions.xml file in parent folder contain the mappings and needs amending
-- match name="Animal_Planet" expression="animalplanet"
-- match name="Animal_Planet" expression="Animal_Planet"
-- match name="Animal_Planet" expression="animal planet"
+- `<match name="Animal_Planet" expression="animalplanet" />`
+- `<match name="Animal_Planet" expression="Animal_Planet" />`
+- `<match name="Animal_Planet" expression="animal planet" />`
 
 Explanations: 
 - name is the name of the pnd, spaces and hyphens are mostly converted to underscores (remember reading about spaces not being allowed for filename but could spot exceptions in the xml)
@@ -22,24 +22,23 @@ is detected, if you replace it in PMS, it won't refresh even after clearing the 
 After some research, to update Plex, the Media-Flags.bundle is here: https://github.com/plexinc-plugins/Media-Flags.bundle/tree/master/Contents/Resources Source: http://forums.plexapp.com/index.php/topic/65514-studio-logos/
 The substitutions.xml XML file [Plex\Library\Application Support\Plex Media Server\Plug-ins\Media-Flags.bundle\Contents\Resources\substitutions.xml] format is below, and can help mapping if the logo doesn't show:
  
-```<PRE><CODE>
-\<MediaFlagSubstitutions\>
-    \<Studio\>
-        \<match name="20th_Century_Fox" expression="20th century fox" />
-        \<match name="20th_Century_Fox" expression="fox 2000" />
-        \<match name="20th_Century_Fox" expression="fox film corp" />
-        \<match name="20th_Century_Fox" expression="twentieth century fox" />        [...]
+```
+<MediaFlagSubstitutions>
+    <Studio>
+        <match name="20th_Century_Fox" expression="20th century fox" />
+        <match name="20th_Century_Fox" expression="fox 2000" />
+        <match name="20th_Century_Fox" expression="fox film corp" />
+        <match name="20th_Century_Fox" expression="twentieth century fox" />        [...]
         [...]
-    \</Studio>
-    \<VideoCodec>
+    </Studio>
+    <VideoCodec>
         <match name="divx" expression=".*divx.*" />
         [...]
-    \</VideoCodec>
-    \<AudioCodec>
+    </VideoCodec>
+    <AudioCodec>
         <match name="dolbydigital" expression="a_ac3" />
         [...]
-    \</AudioCodec>
-\</MediaFlagSubstitutions>
-</CODE></PRE>
+    </AudioCodec>
+</MediaFlagSubstitutions>
 ```
 Found unrelated nice config file here: https://oldwiki.plexapp.com/index.php?title=Advancedsettings.xml
