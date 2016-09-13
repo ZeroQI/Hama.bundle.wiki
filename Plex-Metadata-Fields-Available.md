@@ -7,7 +7,7 @@ ___X___ | class Movie            | Represents a movie (e.g. a theatrical release
 ____X__ | class Album            | Represents a music album.
 _____X_ | class Artist           | Represents an artist or group.
 ______X | Track                  | Represents an audio track (e.g. music, audiobook, podcast, etc.)   
-------- | ---------------------- | --------------------------------------------------------------------------------------------------
+------- | ---------------------- | ---------------------------------------------------------------------------------------
 X_XXXX_ | title                  | A string specifying the title.
 XXXXXX_ | summary                | A string specifying the summary.
 X_XXX__ | originally_available_at| A date object specifying the movie/episode’s original release date.
@@ -23,11 +23,11 @@ __X____ | absolute_index         | An integer specifying the absolute index of t
 ______X | name                   | A string specifying the track’s name.
 _X_____ | episodes               | A map of Episode objects.
 ____X__ | tracks                 | A map of Track objects.
-------- | ---------------------- | ---------------------------------------------------------------------------------------------------
+------- | ---------------------- | ---------------------------------------------------------------------------------------
 __XX___ | writers                | A set of strings specifying the writers.
 __XX___ | directors              | A set of strings specifying the directors.
 __XXX__ | producers              | A set of strings specifying the producers. 
-------- | ---------------------- | ---------------------------------------------------------------------------------------------------
+------- | ---------------------- | ---------------------------------------------------------------------------------------
 ___X___ | year                   | An integer specifying the movie’s release year.
 ___X___ | content_rating_age     | A string specifying the minumum age for viewers of the movie.
 ___X___ | trivia                 | A string containing trivia about the movie.
@@ -40,9 +40,9 @@ XX_XXX_ | posters                | A container of proxy objects representing the
 XX_____ | banners                | A container of proxy objects representing the season’s banner images.
 X__X_X_ | themes                 | A container of proxy objects representing the movie’s theme music.
 __X____ | thumbs                 | A container of proxy objects representing the episode’s thumbnail images.
-------- | ---------------------- | ---------------------------------------------------------------------------------------------------
+------- | ---------------------- | ---------------------------------------------------------------------------------------
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|--------------------------------
+--------------------------------------------------|--------------------------------|--------------------------------
 Metadata source                             | AniDB.net                | TheTVDB.com               | TheMovieDB.net           | OBDbAPI.com                    | Plex TVDB Themes               | Scudlee's mapping file
 --------------------------------------------|--------------------------|---------------------------|--------------------------|--------------------------------|--------------------------------|--------------------------------
 Metadata Hama tags                          | anidb                    | tvdb, tvdb2, tvdb3, tvdb4 | tmdb, tsdb               | imdb                           | N/A                            | N/A
