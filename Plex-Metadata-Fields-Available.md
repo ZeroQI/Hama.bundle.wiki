@@ -62,11 +62,11 @@ TV_Show - Serie   - art                     | No                       | Yes    
 TV_Show - Serie   - posters                 | Yes (variable low res)   | Yes                       | Yes                      | Yes                            |                                | 
 TV_Show - Serie   - banners                 | No                       | Yes                       | No                       |                                |                                | 
 TV_Show - Serie   - themes                  | No                       | No                        |                          |                                | Yes                            | 
----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|--------------------------------
+--- | --- | --- | --- | --- | --- | ---
 TV_Show - Season  - summary                 | No                       | No                        |                          |                                |                                | 
 TV_Show - Season  - posters                 | No                       | Yes                       |                          |                                |                                |  
 TV_Show - Season  - banners                 | No                       | Yes                       |                          |                                |                                |  
----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|--------------------------------
+--- | --- | --- | --- | --- | --- | ---
 TV_Show - Episode - title                   | Yes                      | Yes                       |                          |                                |                                | 
 TV_Show - Episode - summary                 | No                       | Yes                       |                          |                                |                                | 
 TV_Show - Episode - originally_available_at | Yes                      | Yes                       |                          |                                |                                | 
@@ -76,3 +76,4 @@ TV_Show - Episode - writers                 | Yes                      | Yes    
 TV_Show - Episode - directors               | Yes                      | Yes                       |                          |                                |                                |  
 TV_Show - Episode - producers               | Yes                      | Yes                       |                          |                                |                                |  
 TV_Show - Episode - thumbs                  | No                       | Yes                       |                          |                                |                                |  
+--- | --- | --- | --- | --- | --- | ---
