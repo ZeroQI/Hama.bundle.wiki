@@ -47,11 +47,11 @@ Metadata source                             | AniDB.net                | TheTVDB
 --------------------------------------------|--------------------------|---------------------------|--------------------------|--------------------------------|--------------------------------|--------------------------------
 Metadata Hama tags                          | anidb                    | tvdb, tvdb2, tvdb3, tvdb4 | tmdb, tsdb               | imdb                           | N/A                            | N/A
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|--------------------------------
-TV_Show - Serie   - title                   | Yes                      | Yes                       |                          |                                |                                | 
-TV_Show - Serie   - summary                 | Yes                      | Yes                       |                          |                                |                                | 
-TV_Show - Serie   - originally_available_at | Yes                      | Yes                       |                          |                                |                                | 
-TV_Show - Serie   - rating                  | Yes                      | Yes                       |                          |                                |                                | 
-TV_Show - Serie   - studio                  | Yes                      | Yes                       |                          |                                |                                | Yes (If not in AniDB)
+TV_Show - Serie   - title                   | Yes                      | Yes                       |                 | | | 
+TV_Show - Serie   - summary                 | Yes                      | Yes                       |                 | | | 
+TV_Show - Serie   - originally_available_at | Yes                      | Yes                       |                 | | | 
+TV_Show - Serie   - rating                  | Yes                      | Yes                       |                 | | |
+TV_Show - Serie   - studio                  | Yes                      | Yes                       |                 | | | Yes (If not in AniDB)
 TV_Show - Serie   - countries               | ?                        | ?                         |                          |                                |                                | 
 TV_Show - Serie   - duration                | No                       | No                        |                          |                                |                                | 
 TV_Show - Serie   - genres                  | Yes                      | Yes                       |                          |                                |                                | 
