@@ -23,12 +23,12 @@ After some research, to update Plex, the Media-Flags.bundle is here: https://git
 The substitutions.xml XML file [Plex\Library\Application Support\Plex Media Server\Plug-ins\Media-Flags.bundle\Contents\Resources\substitutions.xml] format is below, and can help mapping if the logo doesn't show:
  
 <PRE><CODE>
-\<MediaFlagSubstitutions>
-    \<Studio>
-        <match name="20th_Century_Fox" expression="20th century fox" />
-        <match name="20th_Century_Fox" expression="fox 2000" />
-        <match name="20th_Century_Fox" expression="fox film corp" />
-        <match name="20th_Century_Fox" expression="twentieth century fox" />        [...]
+\<MediaFlagSubstitutions\>
+    \<Studio\>
+        \<match name="20th_Century_Fox" expression="20th century fox" />
+        \<match name="20th_Century_Fox" expression="fox 2000" />
+        \<match name="20th_Century_Fox" expression="fox film corp" />
+        \<match name="20th_Century_Fox" expression="twentieth century fox" />        [...]
         [...]
     \</Studio>
     \<VideoCodec>
