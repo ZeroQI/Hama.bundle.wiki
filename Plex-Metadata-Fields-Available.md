@@ -1,5 +1,5 @@
 TSEMAGT | Metadata Model Classes | Description - Source: http://dev.plexapp.com/docs/agents/models.html 
-------- | ---------------------- | --------------------------------------------------------------------------------------------------
+------- | ---------------------- | ---------------------------------------------------------------------------------------
 X______ | class TV_Show          | Represents a TV show, or the top -level of other episodic content.
 _X_____ | class Season           | Represents a season of a TV show.
 __X____ | class Episode          | Represents an episode of a TV show or other episodic content. 
@@ -42,13 +42,11 @@ X__X_X_ | themes                 | A container of proxy objects representing the
 __X____ | thumbs                 | A container of proxy objects representing the episode’s thumbnail images.
 ------- | ---------------------- | ---------------------------------------------------------------------------------------
 
---- | --- | --- | --- | --- | --- | ---
-Metadata source | AniDB.net | TheTVDB.com | TheMovieDB.net | OBDbAPI.com  | Plex TVDB Themes  | Scudlee's mapping file
---- | --- | --- | --- | --- | --- | ---
-Metadata Hama tags                          | anidb                    | tvdb, tvdb2, tvdb3, tvdb4 | tmdb, tsdb               | imdb                           | N/A                            | N/A
---- | --- | --- | --- | --- | --- | ---
+Metadata source    | AniDB.net | TheTVDB.com | TheMovieDB.net | OBDbAPI.com  | Plex TVDB Themes  | Scudlee's mapping file
+------------------ | --------- | ----------- | -------------- | ------------ | ----------------- | ----------------------
+Metadata Hama tags | anidb | tvdb, tvdb2, tvdb3, tvdb4 | tmdb, tsdb | imdb | N/A | N/A 
+------------------ | --------- | ----------- | -------------- | ------------ | ----------------- | ----------------------
 TV_Show - Serie   - title                   | Yes                      | Yes                       |                 | | | 
-
 TV_Show - Serie   - summary                 | Yes                      | Yes                       |                 | | | 
 TV_Show - Serie   - originally_available_at | Yes                      | Yes                       |                 | | | 
 TV_Show - Serie   - rating                  | Yes                      | Yes                       |                 | | |
