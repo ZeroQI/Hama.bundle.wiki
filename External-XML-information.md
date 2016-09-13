@@ -4,7 +4,7 @@ If empty it will load XMLs from the Resources folder, and i could not link the S
 anime-titles.xml - AniDB HTTP API, contain all anime titles, downloaded from 
 - http://anidb.net/api/anime-titles.xml.gz
 
-anime-list-master.xml - ScudLee's AniDB to TVDB xml mapping file, give studio and episode mapping list for te episode overview
+anime-list-master.xml - ScudLee's AniDB to TVDB xml mapping file, give studio and episode mapping list for the episode overview
 - http://raw.github.com/ScudLee/anime-lists/master/anime-list-master.xml
 
 
