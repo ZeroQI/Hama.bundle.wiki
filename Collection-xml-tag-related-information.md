@@ -1,4 +1,24 @@
-AniDB Serie XML related anime tag
+### ScudLee anime-list-full.xml
+
+ Tags             |  attributes       | Description
+----------------- | ----------------- | -------------------------------------------------------------------
+anime-list        |                   |
+   anime          | anidbid           |   AniDB serie unique id
+                  | tvdbid            |  TheTVDB.com serie unique id
+                  | defaulttvdbseason |  which TVDB season the anidb eps maps to by default, overwritten by mapping list 
+                  | imdbid            | [optional] IMDB serie unique ID
+                  | tmdbid            | [optional] The Movie Database serie unique ID
+name              | [text]            | Main Anime title                                      
+supplemental-info |                   | [optional] contain only studio tag so far
+studio            | [text]            | Animation studio, when absent from AniDB
+mapping-list      |                   | Contain mapping list when AniDB and TheTVDB.com episode numbers differs
+mapping           | anidbseason       | AniDB season
+                  | tvdbseason        | TheTVDB.com season
+                  | [text]            | Episode mapping anidb_ep-tvdb_ep separated by ';', also present at the beginning & end of the string
+    # --------------------------------   -----------------   --------------------------------------------------------------------------------------------------------
+
+
+### AniDB Serie XML related anime tag
 ```
 <relatedanime>
   <relatedanime>
