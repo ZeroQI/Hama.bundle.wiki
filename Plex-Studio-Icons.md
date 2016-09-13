@@ -22,7 +22,7 @@ is detected, if you replace it in PMS, it won't refresh even after clearing the 
 After some research, to update Plex, the Media-Flags.bundle is here: https://github.com/plexinc-plugins/Media-Flags.bundle/tree/master/Contents/Resources Source: http://forums.plexapp.com/index.php/topic/65514-studio-logos/
 The substitutions.xml XML file [Plex\Library\Application Support\Plex Media Server\Plug-ins\Media-Flags.bundle\Contents\Resources\substitutions.xml] format is below, and can help mapping if the logo doesn't show:
  
-<PRE><CODE>
+```<PRE><CODE>
 \<MediaFlagSubstitutions\>
     \<Studio\>
         \<match name="20th_Century_Fox" expression="20th century fox" />
@@ -41,5 +41,5 @@ The substitutions.xml XML file [Plex\Library\Application Support\Plex Media Serv
     \</AudioCodec>
 \</MediaFlagSubstitutions>
 </CODE></PRE>
-
+```
 Found unrelated nice config file here: https://oldwiki.plexapp.com/index.php?title=Advancedsettings.xml
