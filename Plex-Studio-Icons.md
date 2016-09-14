@@ -42,3 +42,7 @@ The substitutions.xml XML file [Plex\Library\Application Support\Plex Media Serv
 </MediaFlagSubstitutions>
 ```
 Found unrelated nice config file here: https://oldwiki.plexapp.com/index.php?title=Advancedsettings.xml
+
+Sources:
+- https://forums.plex.tv/discussion/120618/new-studio-logos-for-media-flags-bundle
+- https://forums.plex.tv/index.php/topic/77636-release-http-anidb-metadata-agent-hama/?p=451061
