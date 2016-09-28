@@ -23,12 +23,12 @@ sudo chown plex:plex /var/lib/plexmediaserver/Library/Application\ Support/Plex\
 sudo service plexmediaserver restart
 ```
 
-##Updating (not working properly)
+##Updating (Should work now)
 This isn't working correctly with the file permissions being changed.
 ```bash
 sudo service plexmediaserver stop
 cd /var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Plug-ins/Hama.bundle
-sudo git pull
+sudo git reset --hard && sudo git pull
 cd /var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Scanners/Series/
 wget -N  https://raw.githubusercontent.com/ZeroQI/Absolute-Series-Scanner/master/Scanners/Series/Absolute%20Series%20Scanner.py && cd
 sudo chown -R plex:plex /var/lib/plexmediaserver
