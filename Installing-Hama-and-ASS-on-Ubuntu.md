@@ -36,7 +36,8 @@ service plexmediaserver restart
 ```
 
 ##Updating (This is untested but should work)
-```service plexmediaserver stop
+```
+service plexmediaserver stop
 cd '/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/Hama.bundle'
 git reset && git pull
 chown -R plex:plex '/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins/Hama.bundle'
@@ -50,7 +51,7 @@ service plexmediaserver restart
 
 requires unzip (apt-get install unzip)
 =======================================
-```bash
+```
 service plexmediaserver stop
 
 mkdir -p '/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Scanners/Series'
@@ -74,7 +75,7 @@ service plexmediaserver restart
 ```
 
 ##Updating (Should work now) - This isn't working correctly with the file permissions being changed.
-```bash
+```
 sudo service plexmediaserver stop
 cd /var/lib/plexmediaserver/Library/Application\ Support/Plex\ Media\ Server/Plug-ins/Hama.bundle
 sudo git reset --hard && sudo git pull
