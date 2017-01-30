@@ -41,7 +41,7 @@ mapping           | anidbseason       | AniDB season
     #</relatedanime>
 ```
 
-AniDB reverse engineered xml ressources definition
+### AniDB reverse engineered xml ressources definition ###
 ```
 AniDB_Resources    = { "1":["http://www.animenewsnetwork.com/encyclopedia/anime.php?id=%s", "ANN"               ], # Anime News Network
                        "2":["http://myanimelist.net/anime/%s"                             , "MAL"               ], # My Anime List
