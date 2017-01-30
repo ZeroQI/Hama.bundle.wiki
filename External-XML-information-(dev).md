@@ -41,6 +41,43 @@ mapping           | anidbseason       | AniDB season
     #</relatedanime>
 ```
 
+AniDB reverse engineered xml ressources definition
+```
+AniDB_Resources    = { "1":["http://www.animenewsnetwork.com/encyclopedia/anime.php?id=%s", "ANN"               ], # Anime News Network
+                       "2":["http://myanimelist.net/anime/%s"                             , "MAL"               ], # My Anime List
+                       "3":["http://www.animenfo.com/animetitle,%s,%s,a.html"             , "AnimeNfo"          ], # Anime NFO
+                       "4":["%s"                                                          , "Official page (jp)"], # Official page (jp)
+                       "5":["%s"                                                          , "Official page (en)"], # Official page (en)
+                       "6":["http://en.wikipedia.org/wiki/%s"                             , "Wiki (en)"         ], # Wiki (en)
+                       "7":["http://ja.wikipedia.org/wiki/%s"                             , "Wiki (jp)"         ], # Wiki (jp)
+                       "8":["http://cal.syoboi.jp/tid/%s/time"                            , "Schedule"          ], # Airing Schedule
+                       "9":["http://www.allcinema.net/prog/show_c.php?num_c=%s"           , "Allcinema"         ], # All cinema
+                      "10":["http://anison.info/data/program/%s.html"                     , "Anison"            ], # Anison
+                      "11":["http://lain.gr.jp/%s"                                        , ".lain"             ], # Lain
+                      "14":["http://vndb.org/v%s"                                         , "VNDB"              ], # VNDB
+                      "15":["http://www.anime.marumegane.com/%s.html"                     , "Marumegane"        ], # Anime Marumegane
+                      "19":["http://ko.wikipedia.org/wiki/%s"                             , "Wiki (ko)"         ], # Wiki (ko)
+                      "20":["http://zh.wikipedia.org/wiki/%s"                             , "Wiki (zh)"         ]  # Wiki (zh)
+                     } # Analysed the AniDB serie page output and compared to the XML file to extract above values
+```
+exemple:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<anime id="6022" restricted="false">
+    [...]
+    <resources>
+        <resource type="1">
+            <externalentity>
+                <identifier>2201</identifier>
+            </externalentity>
+        </resource>
+        <resource type="2">
+            <externalentity>
+                <identifier>17623</identifier>
+            </externalentity>
+        </resource>
+```
+
 ScudLee anime-movieset-list Tags | Attributes | Description
 -------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------
 anime-set-list                   |            |
@@ -78,3 +115,4 @@ RatingCount  | ALL    | unsigned int  | Number of people who have rated the imag
 SeriesName   | fanart | Bolean        | Indicates if the seriesname is included in the image or not.
 ThumbnailPath| fanart | path          | Path to the thumbnail pic, diplayed if fanart only
 VignettePath | fanart | path          | Used exactly the same way as BannerPath, only shows if BannerType is fanart.
+
