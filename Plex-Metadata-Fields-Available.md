@@ -6,7 +6,7 @@ T–––––– | class TV_Show          | Represents a TV show, or the top 
 –––M––– | class Movie            | Represents a movie (e.g. a theatrical release, independent film, home movie, etc.)
 ––––A–– | class Album            | Represents a music album.
 –––––G– | class Artist           | Represents an artist or group.
-––––––T | class Track                  | Represents an audio track (e.g. music, audiobook, podcast, etc.)   
+––––––T | class Track            | Represents an audio track (e.g. music, audiobook, podcast, etc.)   
 ------- | ---------------------- | ---------------------------------------------------------------------------------------
 T–EMAG– | title                  | A string specifying the title.
 TSEMAG– | summary                | A string specifying the summary.
