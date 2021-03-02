@@ -1,6 +1,6 @@
 Relative path need to be in a filelist.tx file for restauration
 i use this to recreate from scanner filelist a fake library with 0 size files
-<pre>code<>
+<pre><code>
 @ECHO OFF
 REM 1 - if no filelist create filelist no folders
 REM 2 - if file there restore
