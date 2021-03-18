@@ -1,3 +1,5 @@
+Just run in the folder with logs Generates by the ASS scanner to recreate the file library
+
 <code>
 <pre>
 @ECHO OFF
